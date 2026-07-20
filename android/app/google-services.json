@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "832829918128",
+    "project_id": "towngaz-mobile-app",
+    "storage_bucket": "towngaz-mobile-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:832829918128:android:dbcc44c8919497a15c6475",
+        "android_client_info": {
+          "package_name": "com.example.towngaz_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwds3GMbkgZ9iO_60OA5YpC648Fxlk1QE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
